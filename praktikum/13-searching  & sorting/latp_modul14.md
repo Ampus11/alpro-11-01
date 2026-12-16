@@ -1,4 +1,4 @@
-# <h1 align="center">Tugas Pendahuluan Modul 14 - “SEARCHING DAN SORTING”</h1>
+# <h1 align="center">Tugas Pendahuluan Modul 13 - “SEARCHING DAN SORTING”</h1>
 <p align="center">[Rizky Fadlurrahman Ramadhan] - [109092630002]</p>
 
 ## Modul 14 - SEARCHING DAN SORTING

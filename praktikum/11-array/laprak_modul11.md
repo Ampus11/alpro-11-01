@@ -1,4 +1,4 @@
-# <h1 align="center">Laporan Praktikum Modul 12 - “ARRAY”</h1>
+# <h1 align="center">Laporan Praktikum Modul 11 - “ARRAY”</h1>
 <p align="center">[Rizky Fadlurrahman Ramadhan] - [109092630002]</p>
 
 ## Dasar Teori

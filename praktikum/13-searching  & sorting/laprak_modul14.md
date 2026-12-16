@@ -1,4 +1,4 @@
-# <h1 align="center">Laporan Praktikum Modul 14 - “SEARCHING AND SORTING”</h1>
+# <h1 align="center">Laporan Praktikum Modul 13 - “SEARCHING AND SORTING”</h1>
 <p align="center">[Rizky Fadlurrahman Ramadhan] - [109092630002]</p>
 
 ## Dasar Teori
